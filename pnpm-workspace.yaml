@@ -15,7 +15,7 @@ catalog:
   "@types/stats.js": ^0.17.4
   "@vitejs/plugin-vue": ^6.0.8
   # Keep the Vite+ pins and browser provider in sync via vp migrate.
-  "@vitest/browser-playwright": 5.1.0
+  "@vitest/browser-playwright": 5.1.1
   "@vue-macros/define-render": ^3.1.4
   "@vue/compiler-dom": ^3.5.42
   "@vue/compiler-sfc": ^3.5.42
@@ -28,12 +28,12 @@ catalog:
   stats.js: ^0.17.0
   typescript: npm:typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2
   unplugin-vue: ^8.0.0
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vite-plus: 1.8.0
   void: 1.11.0
   vue: ^3.5.42
   vue-tsc: ^3.3.11
-  vitest: 5.1.0
+  vitest: 5.1.1
 
 catalogMode: prefer
 
