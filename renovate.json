@@ -27,6 +27,17 @@
       "matchUpdateTypes": ["major"],
       "groupName": null,
       "automerge": false
+    },
+    {
+      "description": "Update the coupled Vite+ toolchain with vp migrate, not independent Renovate bumps",
+      "matchPackageNames": [
+        "vite-plus",
+        "vite",
+        "@voidzero-dev/vite-plus-core",
+        "vitest",
+        "@vitest/browser-playwright"
+      ],
+      "enabled": false
     }
   ]
 }
