@@ -53,5 +53,6 @@ overrides:
   "esbuild@>=0.27.3 <0.28.1": ^0.28.1
   typescript: npm:typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2
   "valibot@<1.4.2": 1.5.0
+  "ws@<8.23.0": ^8.23.0
   vite@*: "catalog:"
   vitest@*: "catalog:"
