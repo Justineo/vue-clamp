@@ -3,8 +3,7 @@ import defineRenderRolldown from "@vue-macros/define-render/rolldown";
 import defineRender from "@vue-macros/define-render/vite";
 import Vue from "unplugin-vue/rolldown";
 import type { UserConfig } from "vite-plus";
-
-type PackConfig = Exclude<NonNullable<UserConfig["pack"]>, unknown[]>;
+import type { PackUserConfig } from "vite-plus/pack";
 
 // The native checker currently reaches its recursive comparison limit on Vite and
 // Rolldown plugin types. Narrow the escape hatch to these arrays and keep the rest
@@ -15,7 +14,7 @@ const packPlugins = [
     isProduction: true,
   }),
   defineRenderRolldown(),
-] as unknown as NonNullable<PackConfig["plugins"]>;
+] as unknown as NonNullable<PackUserConfig["plugins"]>;
 
 export default {
   plugins: vitePlugins,
